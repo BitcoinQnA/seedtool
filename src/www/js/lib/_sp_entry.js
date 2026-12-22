@@ -21,8 +21,13 @@ const api = {
 
   silentPaymentAddressFromRoot(rootXprv, testnet) {
     testnet = !!testnet;
-    const network = testnet ? bitcoin.networks.testnet : bitcoin.networks.bitcoin;
-    const root = bip32.fromBase58(rootXprv, network);
+    // The loaded root key is always a mainnet xprv; parsing it with the testnet
+    // version bytes threw "Invalid network version" and the address never
+    // changed. Read the key with whichever network its prefix belongs to; the
+    // testnet address comes from the coin type 1' path and the tsp prefix.
+    let root;
+    try { root = bip32.fromBase58(rootXprv, bitcoin.networks.bitcoin); }
+    catch (e) { root = bip32.fromBase58(rootXprv, bitcoin.networks.testnet); }
     const coin = testnet ? 1 : 0;
     const scanPath = "m/352'/" + coin + "'/0'/1'/0";
     const spendPath = "m/352'/" + coin + "'/0'/0'/0";
