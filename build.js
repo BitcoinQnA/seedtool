@@ -28,6 +28,7 @@ console.log('Building HTML file...');
       "base-uri 'none'",
       "form-action 'none'",
       "object-src 'none'",
+      'font-src data:',
     ].join('; ');
     const charset = '<meta charset="utf-8" />';
     if (!result.includes(charset)) throw new Error('No charset meta to put the CSP after');

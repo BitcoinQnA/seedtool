@@ -5,6 +5,7 @@
   <meta charset="utf-8" />
   <title>Seed Tool</title>
   <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/site-look.css">
   <meta property="og:title" content="Bitcoin Seed Tool">
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://bitcoiner.guide/assets/img/seedtool.png">
@@ -41,6 +42,8 @@
     <h2>LOADING</h2>
   </div>
 
+  <!-- bitcoiner.guide site bar -->
+  <div class="seed-site-bar"><a aria-label="Bitcoiner Guide home" class="seed-site-brand" href="https://bitcoiner.guide/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 28 32"><path d="M4 2v23l10 6 11-7V12L15 6 9 10V0L4 2Zm5 14 6-4 5 3v7l-6 4-5-3v-7Z"></path></svg><span>bitcoiner<em>.guide</em></span></a><nav aria-label="Bitcoiner Guide" class="seed-site-nav"><a href="https://bitcoiner.guide/mentorship/" rel="noopener noreferrer" target="_blank">Mentorship</a><details><summary>Guides <span>⌄</span></summary><div><a href="https://bitcoiner.guide/library/" rel="noopener noreferrer" target="_blank">All guides</a><a href="https://bitcoiner.guide/verify/" rel="noopener noreferrer" target="_blank">Verify.Supply guide</a><a href="https://bitcoiner.guide/resources/" rel="noopener noreferrer" target="_blank">All resources</a><a href="https://bitcoiner.guide/tools/" rel="noopener noreferrer" target="_blank">Tools &amp; software</a><a href="https://bitcoiner.guide/bips/" rel="noopener noreferrer" target="_blank">BIP explorer</a></div></details><details><summary>Other <span>⌄</span></summary><div><a href="https://bitcoiner.guide/about/" rel="noopener noreferrer" target="_blank">About QnA</a><a href="https://bitcoiner.guide/contact/" rel="noopener noreferrer" target="_blank">Contact</a><a href="https://bitcoiner.guide/podcasts/" rel="noopener noreferrer" target="_blank">Podcasts</a><a href="https://bitcoiner.chat" rel="noopener" target="_blank">Nostr Identifiers ↗</a></div></details></nav><div class="seed-site-actions"><button aria-label="Switch to light theme" class="seed-theme-toggle" type="button"><svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"></path></svg></button></div></div>
   <!-- Top bar (sticky) -->
   <header class="topbar" role="banner">
     <a href="#/" id="homeLink" class="topbar__home" title="Seed Tool home">
@@ -3122,6 +3125,9 @@ m/86'/0'/0'/0/0  ← BIP-86 Taproot (bc1p…)</pre>
   <script class="dev-script" src="js/keys.js"></script>
   <script class="dev-script" src="js/backup-sheet.js"></script>
   <script class="dev-script" src="js/shell.js"></script>
+  <script class="dev-script" src="js/site-theme.js"></script>
+  <script class="dev-script" src="js/learn-steps.js"></script>
+  <script class="dev-script" src="js/focus-mode.js"></script>
 
   <script id="dev-reload">// Dev server only: reload when a file changes or the server restarts.
     // build.js removes this tag from the built page.
