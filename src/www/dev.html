@@ -75,7 +75,8 @@
     </span>
     <div class="online-banner__body">
       <p class="online-banner__lead"><strong>Online connection detected.</strong> Don't load real seeds while online. A few features (BIP-353 Resolve, BIP-47 PayNym lookup) are online by design and won't work otherwise.</p>
-      <p class="online-banner__note">Tor Browser and some hardened browsers always report online for anti-fingerprinting reasons. If you're certain you're offline (e.g. Tails with networking disabled), this is a false positive and can be safely dismissed.</p>
+      <details class="online-banner__more"><summary>Using Tor or Tails?</summary>
+      <p class="online-banner__note">Tor Browser and some hardened browsers always report online for anti-fingerprinting reasons. If you're certain you're offline (e.g. Tails with networking disabled), this is a false positive and can be safely dismissed.</p></details>
     </div>
     <button type="button" class="online-banner__dismiss" id="onlineBannerDismiss" aria-label="Dismiss this warning" title="Dismiss">&times;</button>
   </div>

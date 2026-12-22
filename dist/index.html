@@ -4248,6 +4248,16 @@ input[type=checkbox],input[type=radio]{accent-color:var(--q-orange)}
 .learn-curve circle:first-of-type{fill:var(--q-orange)}.learn-curve circle:last-of-type{fill:var(--q-success)}
 .learn-curve text{fill:var(--q-white);font-family:ui-monospace,monospace}
 @media(max-width:600px){.learn__data code,.learn__data pre,.learn__data-value{overflow-wrap:anywhere;word-break:break-all;white-space:pre-wrap}}
+/* Online warning: one line, Tor/Tails note behind a disclosure */
+.online-banner{padding-top:7px;padding-bottom:7px;align-items:center}
+.online-banner__icon{margin-top:0}
+.online-banner__body{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px}
+.online-banner__lead{margin:0}
+.online-banner__more summary{cursor:pointer;color:var(--q-muted);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;list-style:none}
+.online-banner__more summary::-webkit-details-marker{display:none}
+.online-banner__more[open]{flex-basis:100%}
+.online-banner__more[open] summary{display:none}
+.online-banner__more .online-banner__note{margin-top:2px}
 
 </style>
   <style>
@@ -4361,7 +4371,8 @@ body:has([data-mf-active]) .lm-notice{display:none!important}
     </span>
     <div class="online-banner__body">
       <p class="online-banner__lead"><strong>Online connection detected.</strong> Don't load real seeds while online. A few features (BIP-353 Resolve, BIP-47 PayNym lookup) are online by design and won't work otherwise.</p>
-      <p class="online-banner__note">Tor Browser and some hardened browsers always report online for anti-fingerprinting reasons. If you're certain you're offline (e.g. Tails with networking disabled), this is a false positive and can be safely dismissed.</p>
+      <details class="online-banner__more"><summary>Using Tor or Tails?</summary>
+      <p class="online-banner__note">Tor Browser and some hardened browsers always report online for anti-fingerprinting reasons. If you're certain you're offline (e.g. Tails with networking disabled), this is a false positive and can be safely dismissed.</p></details>
     </div>
     <button type="button" class="online-banner__dismiss" id="onlineBannerDismiss" aria-label="Dismiss this warning" title="Dismiss">&times;</button>
   </div>

@@ -120,3 +120,13 @@ input[type=checkbox],input[type=radio]{accent-color:var(--q-orange)}
 .learn-curve circle:first-of-type{fill:var(--q-orange)}.learn-curve circle:last-of-type{fill:var(--q-success)}
 .learn-curve text{fill:var(--q-white);font-family:ui-monospace,monospace}
 @media(max-width:600px){.learn__data code,.learn__data pre,.learn__data-value{overflow-wrap:anywhere;word-break:break-all;white-space:pre-wrap}}
+/* Online warning: one line, Tor/Tails note behind a disclosure */
+.online-banner{padding-top:7px;padding-bottom:7px;align-items:center}
+.online-banner__icon{margin-top:0}
+.online-banner__body{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px}
+.online-banner__lead{margin:0}
+.online-banner__more summary{cursor:pointer;color:var(--q-muted);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;list-style:none}
+.online-banner__more summary::-webkit-details-marker{display:none}
+.online-banner__more[open]{flex-basis:100%}
+.online-banner__more[open] summary{display:none}
+.online-banner__more .online-banner__note{margin-top:2px}
