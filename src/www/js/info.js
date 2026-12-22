@@ -544,6 +544,7 @@ window.infoHtml = {
           <li>V2.3.0 - ADD: Standalone tools (PSBT, Miniscript, Lightning, BIP-353, Sign & Verify, Silent Payments, Shamir, BIP-329 labels), seed recovery and the Learn walkthrough</li>
           <li>V2.4.0 - ADD: QR scanning, Seed XOR split mode, printable backup sheet, Nostr keys, output descriptors, standard SeedQR, BIP85 base85 passwords and dice, passphrase lists.    FIX: Seed XOR, One Time Pad and raw entropy errors, Clear seed wipes everything, Content Security Policy</li>
           <li>V2.4.1 - ADD: One SeedQR button with a SeedQR / Compact SeedQR switch.    FIX: Mobile layout (seed tabs, word boxes, seed cards, cut-off text boxes, dropdowns, sub-tabs)</li>
+          <li>V2.4.2 - ADD: bitcoiner.guide look with a light and dark theme, guided steps on the Learn page.    FIX: BIP-322 message signing, testnet Silent Payment address, word box labels, white print page. SECURITY: bitcoinjs-lib updated (GHSA-8vv3-6qpc-gpw6)</li>
         </ul>`,
   UNKNOWN: /*html*/ `
         <h3>ERROR: 404</h3>
